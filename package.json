@@ -3,7 +3,8 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "start": "node ./bin/www"
+    "start": "node ./bin/www",
+    "seed": "node seed/seedGames.js"
   },
   "dependencies": {
     "connect-mongo": "^6.0.0",
